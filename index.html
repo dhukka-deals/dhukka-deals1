@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dhukka Deals — Travel More. Spend Less.</title>
+    <meta name="description" content="Dhukka Deals — discounted flights, hotels and digital services. Save 10-30% on bookings." />
+    <style>
+      :root{--blue:#1A4FFF;--sky:#74BFFF;--gold:#D6A600;--char:#2C2C2C;--bg:#F6F8FB}
+      *{box-sizing:border-box}
+      body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0;color:var(--char);background:var(--bg)}
+      header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;background:#fff;border-bottom:1px solid #e6e9ef}
+      .logo{display:flex;gap:10px;align-items:center}
+      .logo .mark{width:44px;height:44px;background:linear-gradient(135deg,var(--blue),var(--sky));border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+      nav a{margin-left:18px;color:var(--char);text-decoration:none;font-weight:600}
+      .hero{padding:56px 20px;text-align:center;background:linear-gradient(180deg,rgba(26,79,255,0.08),transparent)}
+      .hero h1{font-size:36px;margin:0 0 12px}
+      .hero p{margin:0 0 20px;color:#475569}
+      .btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700}
+      .container{max-width:1100px;margin:0 auto;padding:36px 20px}
+      .grid{display:grid;gap:18px}
+      .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+      .card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(28,50,78,0.06)}
+      .card h3{margin:8px 0}
+      .services{display:flex;flex-wrap:wrap;gap:12px}
+      footer{background:#0f1724;color:#fff;padding:20px;text-align:center}
+      form{display:grid;gap:10px}
+      input,select,textarea{padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+      label{font-weight:600;font-size:14px}
+      .small{font-size:13px;color:#6b7280}
+      @media (max-width:880px){.grid.cols-3{grid-template-columns:1fr}.logo .hide-mobile{display:none}.hero h1{font-size:28px}}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <div class="mark">D</div>
+        <div>
+          <div style="font-weight:800">Dhukka Deals</div>
+          <div class="small">Travel More. Spend Less.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#deals">Deals</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h1>Travel More. Spend Less.</h1>
+        <p>Exclusive discounts up to 30% on flights, hotels and digital services. Fast quotes — secure bookings.</p>
+        <a class="btn" href="#quote">Get a Quote</a>
+      </div>
+    </section>
+
+    <main class="container">
+      <section id="deals">
+        <h2 style="margin-bottom:12px">Top Travel Deals</h2>
+        <div class="grid cols-3">
+          <div class="card" aria-hidden="false">
+            <div style="font-size:28px">✈️</div>
+            <h3>Discounted Flights</h3>
+            <p class="small">Save 10–25% on domestic and international flights. Last-minute and round-trip options.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:28px">🏨</div>
+            <h3>Hotel Deals</h3>
+            <p class="small">Premium hotels at reduced rates, flexible cancellation options when available.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:28px">🎟️</div>
+            <h3>Packages & Bundles</h3>
+            <p class="small">Flight + hotel bundles for higher savings. Custom itineraries for groups and families.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" style="margin-top:28px">
+        <h2 style="margin-bottom:12px">Digital Services</h2>
+        <div class="grid cols-3">
+          <div class="card">
+            <h3>Streaming Subscriptions</h3>
+            <p class="small">Netflix, Hulu, Spotify, and more — grouped or individual options.</p>
+          </div>
+          <div class="card">
+            <h3>Software & VPNs</h3>
+            <p class="small">Microsoft 365, Adobe, top VPN services — for individuals and SMBs.</p>
+          </div>
+          <div class="card">
+            <h3>Gift Cards & Tickets</h3>
+            <p class="small">Gift cards, event tickets, and digital passes at reduced rates.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="quote" style="margin-top:36px">
+        <h2 style="margin-bottom:12px">Quick Quote</h2>
+        <div class="card">
+          <form id="quoteForm">
+            <label for="type">What do you need?</label>
+            <select id="type" name="type">
+              <option value="flight">Flight</option>
+              <option value="hotel">Hotel</option>
+              <option value="package">Package</option>
+              <option value="subscription">Subscription</option>
+            </select>
+
+            <label for="from">From</label>
+            <input id="from" name="from" placeholder="City or airport" />
+
+            <label for="to">To</label>
+            <input id="to" name="to" placeholder="City or airport" />
+
+            <label for="dates">Dates</label>
+            <input id="dates" name="dates" placeholder="2025-12-20 to 2025-12-26" />
+
+            <label for="name">Your name</label>
+            <input id="name" name="name" placeholder="Full name" />
+
+            <label for="contact">Contact (WhatsApp or email)</label>
+            <input id="contact" name="contact" placeholder="+1 555 555 5555 or email@example.com" />
+
+            <label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Any preferences or budget"></textarea>
+
+            <div style="display:flex;gap:10px;align-items:center;margin-top:8px">
+              <button type="submit" class="btn">Send Request</button>
+              <div class="small">We reply within 10–30 minutes.</div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:36px;margin-bottom:36px">
+        <h2 style="margin-bottom:12px">Contact & Support</h2>
+        <div class="card" style="display:flex;flex-direction:column;gap:12px">
+          <div class="small">WhatsApp / Phone: <strong>+1 (555) 555-5555</strong></div>
+          <div class="small">Email: <strong>info@dhukkadeals.com</strong></div>
+          <a href="https://wa.me/15555555555" class="btn" target="_blank" rel="noreferrer noopener" style="width:220px;text-align:center">Message on WhatsApp</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div style="margin-bottom:6px">© <strong>Dhukka Deals</strong> — Travel More. Spend Less.</div>
+        <div class="small">Terms &amp; Conditions • Privacy Policy</div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('quoteForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        const data = {
+          type: e.target.type.value,
+          from: e.target.from.value,
+          to: e.target.to.value,
+          dates: e.target.dates.value,
+          name: e.target.name.value,
+          contact: e.target.contact.value,
+          notes: e.target.notes.value
+        };
+        if(!data.name || !data.contact || !data.to){
+          alert('Please enter your name, contact, and destination.');
+          return;
+        }
+        const text = encodeURIComponent(`Quote request from ${data.name}\nType: ${data.type}\nFrom: ${data.from}\nTo: ${data.to}\nDates: ${data.dates}\nContact: ${data.contact}\nNotes: ${data.notes}`);
+        window.open('https://wa.me/15555555555?text='+text, '_blank');
+      });
+    </script>
+  </body>
+</html>
